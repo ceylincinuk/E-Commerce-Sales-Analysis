@@ -65,3 +65,7 @@ E-Commerce-Sales-Analysis/
 - Identify trends and patterns
 - Practice data analysis techniques
 - Build a data analytics portfolio
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](image.png)
